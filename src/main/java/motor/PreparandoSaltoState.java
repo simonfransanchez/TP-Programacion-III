@@ -19,7 +19,6 @@ public class PreparandoSaltoState implements State{
     }
 
     public void iniciarSalto(){
-
         System.out.println("no se pudo iniciar el salto");
     }
     public void terminarWarp(){

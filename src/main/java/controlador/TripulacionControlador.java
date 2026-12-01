@@ -1,6 +1,6 @@
 package controlador;
 
-import naves.NaveBase;
+import naves.*;
 import vista.CrearTripulanteVista;
 import tripulacion.Tripulante;
 import universoParalelo.SimuladorRecondito;
@@ -8,7 +8,7 @@ import tripulacion.Cargo;
 import tripulacion.Origen;
 import asistente.Asistente;
 import destinoytablero.Tablero;
-import elementos.ElementoDelUniverso;
+import elementos.*;
 import vista.VistaControlNave;
 import vista.paneles.PanelVisor;
 import vista.VistaTripulantes;
@@ -116,6 +116,10 @@ public class TripulacionControlador {
 private void finalizar() {
 
     ArrayList<ElementoDelUniverso> elementos = new ArrayList<>();
+    elementos.add(new Asteroide(10));
+    elementos.add(new Asteroide(10));
+    elementos.add(new EstacionDeCarga(20,20));
+    elementos.add(new NaveEnemiga(NaveFactory.getNave("Combate")));
 
     Tablero tablero;
     try {
